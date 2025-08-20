@@ -1,0 +1,103 @@
+---
+title: '![](./logo.png)<br><br>Chamada para Seleção de Bolsista PIBIC - Edital PROPPG 06/2025'
+subtitle: "Projeto de Pesquisa: Ecossistemas multiplataforma e ataques à integridade da informação em saúde: os movimentos antivacina no Brasil"
+author: Eric Brasil
+date: 2025-08-20
+lang: pt-BR
+institute: "Instituto de Humanidades e Letras, Universidade da Integração da Lusofonia Afro-brasileira (UNILAB)"
+logo: logo.png
+footer: |
+  <a href="https://ericbrasil.com.br/">Eric Brasil</a> |
+  <a href="https://ericbrasil.com.br/contact/">Entre em contato</a> |
+description: "Chamada para Seleção de Bolsista PIBIC para o projeto de pesquisa 'Ecossistemas multiplataforma e ataques à integridade da informação em saúde: os movimentos antivacina no Brasil', coordenado pelo professor Eric Brasil. O/a bolsista ficará responsável pelo plano de trabalho 'Desinformação em saúde, sociologia digital e polarização política no Brasil'."
+toc: true
+toc-title: "Sumário"
+toc-depth: 4
+number-sections: true
+theme: 
+  light: default
+  dark: darkly
+highlight-style: tango
+---
+
+## Informações Gerais
+
+Convido estudantes de graduação do Instituto de Humanidades e Letras da UNILAB a se candidatarem à vaga de bolsista de iniciação científica para o projeto de pesquisa:
+
+**Título do Projeto:** *Ecossistemas multiplataforma e ataques à integridade da informação em saúde: os movimentos antivacina no Brasil*  
+
+**Plano de Trabalho:** *Desinformação em saúde, sociologia digital e polarização política no Brasil*  
+
+- Vigência: setembro/2025 a agosto/2026  
+- Valor da bolsa: R$ 700,00/mês  
+- Carga horária: 20h semanais  
+- Orientador: Prof. Eric Brasil (IHL/UNILAB)  
+- Laboratórios envolvidos: IHL/UNILAB e LABHDUFBA (UFBA)  
+
+- [Clique aqui](./projeto.pdf) para acessar o projeto de pesquisa completo.  
+- [Clique aqui](./plano_cnpq.pdf) para acessar o plano de trabalho.  
+
+---
+
+## Requisitos para a candidatura
+
+1. Estar regularmente matriculado em um curso de graduação do Instituto de Humanidades e Letras da UNILAB.  
+2. Ter coeficiente de rendimento acadêmico ≥ 7,0 (CNPq). 
+3. Não ter vínculo empregatício nem outra bolsa acadêmica (exceto auxílios estudantis).  
+4. Dedicar 20 horas semanais às atividades da pesquisa.  
+5. Disponibilidade para **reuniões mensais presenciais em Salvador (LABHDUFBA)**.  
+6. Desenvolver o **Trabalho de Conclusão de Curso (TCC)** vinculado à pesquisa sob minha orientação.  
+7. Preferencialmente:  
+   - Conhecimento básico de Python ou outra linguagem de programação;
+   - Inglês instrumental  
+   - Estar cursando História ou Ciências Sociais.
+
+---
+
+## Perfil esperado
+
+- Interesse em ferramentas e métodos digitais aplicados às humanidades e ciências sociais.  
+- Capacidade de trabalho em equipe multidisciplinar.  
+- Compromisso com prazos e demandas regulares.  
+- Responsabilidade no tratamento de **dados sigilosos e sensíveis**.  
+- Respeito, empatia e tolerância.  
+
+---
+
+## Processo de Seleção
+
+**Etapa 1 (eliminatória):** Análise de documentos (carta de interesse, histórico escolar, currículo Lattes atualizado).  
+**Etapa 2 (classificatória):** Entrevista online (Google Meet).  
+
+---
+
+## Cronograma do Processo Seletivo
+
+Os/as candidatos/as devem enviar, até o prazo de inscrição, os seguintes documentos para [profericbrasil@unilab.edu.br](mailto:profericbrasil@unilab.edu.br):  
+
+- Carta de interesse (.md, .txt, .odt ou .pdf);  
+- Histórico escolar atualizado (pdf);  
+- Currículo Lattes atualizado (pdf).  
+
+| Etapa | Data | Observações |
+|-------|------|-------------|
+| **Inscrições** | até 24/08/2025, 23h59 | Envio da documentação para o e-mail indicado. |
+| **Resultado da 1ª fase** | 25/08/2025, até 18h | Divulgação por e-mail aos inscritos. |
+| **Entrevistas** | 26/08/2025 | Via Google Meet, horário a confirmar. |
+| **Resultado final** | 27/08/2025, até 12h | Divulgação por e-mail. |
+| **Entrega da documentação completa** | 28/08/2025 | Conforme edital institucional. |
+
+---
+
+## Detalhes do Plano de Trabalho
+
+O plano de trabalho **"Desinformação em saúde, sociologia digital e polarização política no Brasil"** tem como objetivo investigar a interação entre desinformação em saúde, discursos de ódio e polarização política nas plataformas digitais.  
+
+As atividades envolvem:  
+
+- Coleta de dados no Telegram e YouTube;  
+- Aplicação de técnicas de NLP e análise de redes sociais digitais;  
+- Interpretação crítica dos padrões discursivos e bolhas de influência;  
+- Redação de relatório técnico, artigo acadêmico e recomendações para políticas públicas.  
+
+Para mais informações: [profericbrasil@unilab.edu.br](mailto:profericbrasil@unilab.edu.br)  
