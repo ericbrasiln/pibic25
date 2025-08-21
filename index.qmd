@@ -2,7 +2,7 @@
 title: '![](./logo.png)<br><br>Chamada para Seleção de Bolsista PIBIC - Edital PROPPG 06/2025'
 subtitle: "Projeto de Pesquisa: Ecossistemas multiplataforma e ataques à integridade da informação em saúde: os movimentos antivacina no Brasil"
 author: Eric Brasil
-date: 2025-08-20
+date: 2025-08-21
 lang: pt-BR
 institute: "Instituto de Humanidades e Letras, Universidade da Integração da Lusofonia Afro-brasileira (UNILAB)"
 logo: logo.png
@@ -81,8 +81,8 @@ Os/as candidatos/as devem enviar, até o prazo de inscrição, os seguintes docu
 
 | Etapa | Data | Observações |
 |-------|------|-------------|
-| **Inscrições** | até 24/08/2025, 23h59 | Envio da documentação para o e-mail indicado. |
-| **Resultado da 1ª fase** | 25/08/2025, até 18h | Divulgação por e-mail aos inscritos. |
+| **Inscrições** | até 25/08/2025, 12h | Envio da documentação para o e-mail indicado. |
+| **Resultado da 1ª fase** | 25/08/2025, até 23h59 | Divulgação por e-mail aos inscritos. |
 | **Entrevistas** | 26/08/2025 | Via Google Meet, horário a confirmar. |
 | **Resultado final** | 27/08/2025, até 12h | Divulgação por e-mail. |
 | **Entrega da documentação completa** | 28/08/2025 | Conforme edital institucional. |
@@ -101,3 +101,5 @@ As atividades envolvem:
 - Redação de relatório técnico, artigo acadêmico e recomendações para políticas públicas.  
 
 Para mais informações: [profericbrasil@unilab.edu.br](mailto:profericbrasil@unilab.edu.br)  
+
+![](card.png)
